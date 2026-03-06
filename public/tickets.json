@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TIC-101",
+    "title": "Login Authentication Failure",
+    "description": "Users reporting 500 error when attempting to log in via OAuth.",
+    "customer": "TechCorp Solutions",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2026-03-05T08:30:00Z"
+  },
+  {
+    "id": "TIC-102",
+    "title": "Slow Dashboard Loading",
+    "description": "The main analytics dashboard takes over 10 seconds to render for large datasets.",
+    "customer": "Global Retail Inc.",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-03-04T14:15:00Z"
+  },
+  {
+    "id": "TIC-103",
+    "title": "Update Billing Address",
+    "description": "Customer needs to change their primary credit card and billing office address.",
+    "customer": "Green Valley Apps",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2026-03-03T09:45:00Z"
+  },
+  {
+    "id": "TIC-104",
+    "title": "Mobile App Crashing on iOS 18",
+    "description": "App closes immediately after splash screen on latest iOS beta.",
+    "customer": "Individual User",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-05T07:10:00Z"
+  },
+  {
+    "id": "TIC-105",
+    "title": "Missing Export Data",
+    "description": "CSV export for February monthly report is missing the 'Tax' column.",
+    "customer": "FinTrack Ltd.",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2026-03-02T11:20:00Z"
+  },
+  {
+    "id": "TIC-106",
+    "title": "API Rate Limit Increase Request",
+    "description": "Client requesting a bump from 1k to 5k requests per minute for migration.",
+    "customer": "DataStream Co.",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2026-03-04T16:55:00Z"
+  },
+  {
+    "id": "TIC-107",
+    "title": "Forgotten Password Reset",
+    "description": "User cannot receive the password reset email in their inbox or spam.",
+    "customer": "Sarah Jenkins",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2026-03-05T10:05:00Z"
+  },
+  {
+    "id": "TIC-108",
+    "title": "Database Connection Timeout",
+    "description": "Intermittent timeouts occurring in the US-East region production cluster.",
+    "customer": "CloudSystems",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2026-03-05T09:00:00Z"
+  },
+  {
+    "id": "TIC-109",
+    "title": "UI Bug: Overlapping Buttons",
+    "description": "The 'Submit' and 'Cancel' buttons overlap on smaller screen resolutions (under 400px).",
+    "customer": "DesignHub",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-03-04T13:40:00Z"
+  },
+  {
+    "id": "TIC-110",
+    "title": "Integration with Slack Failing",
+    "description": "Webhooks are not firing when a new lead is generated.",
+    "customer": "SalesFlow",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-05T11:12:00Z"
+  },
+  {
+    "id": "TIC-111",
+    "title": "Terms of Service Update Inquiry",
+    "description": "Legal team needs clarification on Section 4.2 regarding data retention.",
+    "customer": "Enterprise Corp",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2026-03-01T15:30:00Z"
+  },
+  {
+    "id": "TIC-112",
+    "title": "Feature Request: Dark Mode",
+    "description": "Multiple users asking for a native dark mode toggle in the web portal.",
+    "customer": "Community Feedback",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-03-02T10:00:00Z"
+  }
+]
